@@ -1,5 +1,7 @@
 package domain;
 
+import domain.enums.TipoPasajero;
+
 public class Pasajero extends Persona {
     private TipoPasajero tipoPasajero;
 

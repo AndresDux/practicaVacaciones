@@ -3,7 +3,7 @@ package domain;
 public class Piloto extends Persona {
     private int aniosExperiencia;
 
-    public Piloto (int id, String nombre, int edad, int aniosExperiencia) {
+    public Piloto(int id, String nombre, int edad, int aniosExperiencia) {
         super(id, nombre, edad);
         this.aniosExperiencia = aniosExperiencia;
     }

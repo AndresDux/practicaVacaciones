@@ -5,7 +5,7 @@ public class Persona {
     private String nombre;
     private int edad;
 
-    public Persona (int id, String nombre, int edad) {
+    public Persona(int id, String nombre, int edad) {
         this.id = id;
         this.nombre = nombre;
         this.edad = edad;

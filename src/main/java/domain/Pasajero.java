@@ -21,4 +21,11 @@ public class Pasajero extends Persona {
     public void setTipoPasajero(TipoPasajero tipoPasajero){
         this.tipoPasajero = tipoPasajero;
     }
+
+    //PARA QUE MUESTRE TODOS LOS DATOS AL LLAMAR A GETPASAJERO. EL PRINT LLAMA AL MÉT.ODO TOSTRING AUTOMÁTICAMENTE.
+//    @Override
+//    public String toString() {
+//        return "ID: " + getId() + "\nNOMBRE: " + getNombre() +
+//                "\nEDAD: " + getEdad() + "\nTIPO DE PASAJERO: " + getTipoPasajero();
+//    }
 }
